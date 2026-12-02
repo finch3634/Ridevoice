@@ -18,6 +18,11 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
 
+      - name: Verify project files
+        run: |
+          ls -la
+          ls -la app || true
+
       - name: Setup Gradle & Build APK
         run: |
           gradle wrapper --gradle-version 8.4 --distribution-type bin
